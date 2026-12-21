@@ -1,5 +1,10 @@
 {
- "ingredientes": {},
+ "ingredientes": {
+  "01123": {
+   "h": "1bb7e482",
+   "ia": true
+  }
+ },
  "recetas": {
   "BR101": {
    "h": "11cba570",

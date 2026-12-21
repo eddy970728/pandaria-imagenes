@@ -3,4 +3,5 @@
 ## Tanda 1 (21 dic 2026) · en curso
 - Subidas: CU01 (Congrí), UY01 (Asado de tira), R29 (Tacos al pastor), BR101 (Feijoada), US06 (Hamburguesa smash), ES65 (Paella valenciana).
 - Rechazadas: ES65 (primer intento: tenía dientes de ajo, que la receta no lleva).
-- Pendientes: los ingredientes 01123, 20044, 05062, 01077, 11529, 11282, 11215, 11352, 11124, 11821.
+- Ingredientes subidos: 01123 (huevo).
+- Pendientes: los ingredientes 20044, 05062, 01077, 11529, 11282, 11215, 11352, 11124, 11821.
