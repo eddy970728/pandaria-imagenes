@@ -7,4 +7,4 @@
 
 ## Tanda 2 (21 dic 2026) · en curso
 - Subidas: VE03 (Pabellón criollo), CU06 (Lechón asado), UY09 (Pascualina), R28 (Guacamole), BR114 (Pão de queijo), US04 (Macarrones con queso).
-- Ingredientes subidos: 11253 (lechuga), 09040 (banana), PD00219 (manzana), 09200 (naranja), 09150 (limón), 20081 (harina), 19335 (azúcar).
+- Ingredientes subidos: 11253 (lechuga), 09040 (banana), PD00219 (manzana), 09200 (naranja), 09150 (limón), 20081 (harina), 19335 (azúcar), 04053 (aceite de oliva).
