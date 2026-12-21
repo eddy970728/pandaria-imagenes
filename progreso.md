@@ -10,4 +10,4 @@
 - Ingredientes subidos: 11253 (lechuga), 09040 (banana), PD00219 (manzana), 09200 (naranja), 09150 (limón), 20081 (harina), 19335 (azúcar), 04053 (aceite de oliva), 04060 (aceite de girasol), 02047 (sal).
 
 ## Tanda 3 (21 dic 2026) · en curso
-- Subidas: R33 (Gazpacho), VE01 (Arepa reina pepiada), CU08 (Vaca frita).
+- Subidas: R33 (Gazpacho), VE01 (Arepa reina pepiada), CU08 (Vaca frita), UY03 (Puchero).
