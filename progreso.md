@@ -5,6 +5,6 @@
 - Rechazadas: ES65 (primer intento: tenía dientes de ajo, que la receta no lleva).
 - Ingredientes subidos: 01123 (huevo), 20044 (arroz), 05062 (pechuga), 01077 (leche), 11529 (tomate), 11282 (cebolla), 11215 (ajo), 11352 (papa), 11124 (zanahoria), 11821 (morrón rojo).
 
-## Tanda 2 (21 dic 2026) · en curso
+## Tanda 2 (21 dic 2026) · completa
 - Subidas: VE03 (Pabellón criollo), CU06 (Lechón asado), UY09 (Pascualina), R28 (Guacamole), BR114 (Pão de queijo), US04 (Macarrones con queso).
-- Ingredientes subidos: 11253 (lechuga), 09040 (banana), PD00219 (manzana), 09200 (naranja), 09150 (limón), 20081 (harina), 19335 (azúcar), 04053 (aceite de oliva), 04060 (aceite de girasol).
+- Ingredientes subidos: 11253 (lechuga), 09040 (banana), PD00219 (manzana), 09200 (naranja), 09150 (limón), 20081 (harina), 19335 (azúcar), 04053 (aceite de oliva), 04060 (aceite de girasol), 02047 (sal).
