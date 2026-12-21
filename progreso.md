@@ -11,3 +11,4 @@
 
 ## Tanda 3 (21 dic 2026) · en curso
 - Subidas: R33 (Gazpacho), VE01 (Arepa reina pepiada), CU08 (Vaca frita), UY03 (Puchero), MX04 (Enchiladas verdes), BR102 (Brigadeiro).
+- Ingredientes subidos: 18069 (pan blanco).
