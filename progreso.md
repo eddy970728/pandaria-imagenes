@@ -1,6 +1,6 @@
 # Progreso de las fotos
 
-## Tanda 1 (21 dic 2026) · en curso
+## Tanda 1 (21 dic 2026) · completa
 - Subidas: CU01 (Congrí), UY01 (Asado de tira), R29 (Tacos al pastor), BR101 (Feijoada), US06 (Hamburguesa smash), ES65 (Paella valenciana).
 - Rechazadas: ES65 (primer intento: tenía dientes de ajo, que la receta no lleva).
 - Ingredientes subidos: 01123 (huevo), 20044 (arroz), 05062 (pechuga), 01077 (leche), 11529 (tomate), 11282 (cebolla), 11215 (ajo), 11352 (papa), 11124 (zanahoria), 11821 (morrón rojo).
