@@ -1,5 +1,10 @@
 {
- "v": 0,
- "recetas": {},
- "ingredientes": {}
+ "ingredientes": {},
+ "recetas": {
+  "CU01": {
+   "h": "fa7c871a",
+   "ia": true
+  }
+ },
+ "v": 1
 }
