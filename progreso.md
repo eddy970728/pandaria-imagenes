@@ -6,4 +6,4 @@
 - Ingredientes subidos: 01123 (huevo), 20044 (arroz), 05062 (pechuga), 01077 (leche), 11529 (tomate), 11282 (cebolla), 11215 (ajo), 11352 (papa), 11124 (zanahoria), 11821 (morrón rojo).
 
 ## Tanda 2 (21 dic 2026) · en curso
-- Subidas: VE03 (Pabellón criollo), CU06 (Lechón asado), UY09 (Pascualina).
+- Subidas: VE03 (Pabellón criollo), CU06 (Lechón asado), UY09 (Pascualina), R28 (Guacamole).
