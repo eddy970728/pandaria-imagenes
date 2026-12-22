@@ -9,8 +9,7 @@
 - Subidas: VE03 (Pabellón criollo), CU06 (Lechón asado), UY09 (Pascualina), R28 (Guacamole), BR114 (Pão de queijo), US04 (Macarrones con queso).
 - Ingredientes subidos: 11253 (lechuga), 09040 (banana), PD00219 (manzana), 09200 (naranja), 09150 (limón), 20081 (harina), 19335 (azúcar), 04053 (aceite de oliva), 04060 (aceite de girasol), 02047 (sal).
 
-## Tanda 3 (21 dic 2026) · en curso
+## Tanda 3 (21 dic 2026) · completa
 - Subidas: R33 (Gazpacho), VE01 (Arepa reina pepiada), CU08 (Vaca frita), UY03 (Puchero), MX04 (Enchiladas verdes), BR102 (Brigadeiro).
-- Ingredientes subidos: 18069 (pan blanco), 20120 (fideos secos), 01026 (mozzarella), 01116 (yogur), 01001 (manteca), 23562 (carne picada), 16015 (porotos negros), 16069 (lentejas), 15121 (atún).
+- Ingredientes subidos: 18069 (pan blanco), 20120 (fideos secos), 01026 (mozzarella), 01116 (yogur), 01001 (manteca), 23562 (carne picada), 16015 (porotos negros), 16069 (lentejas), 15121 (atún), 11485 (zapallo).
 - Rechazadas: 01026 (primer intento: mozzarella fresca en bola; Eddy prefirió la de barra).
-- Pendientes: 11485.
