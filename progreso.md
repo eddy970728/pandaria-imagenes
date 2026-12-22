@@ -21,5 +21,5 @@
 
 ## Tanda 5 (22 dic 2026) · en curso
 - Recetas subidas: BR104, US01, VE08, CU19, UY10, ES03 (tanda 5 de recetas completa).
-- Ingredientes pendientes: 09003, 09004, 09218, 09112, 09159, 09132, 09252, 09236, 09021, 09279.
-- Ingredientes subidos: 09003 (manzana con piel).
+- Ingredientes pendientes: 09218 (mandarina), 09112 (pomelo), 09159 (lima ácida), 09132 (uva), 09252 (pera), 09236 (durazno), 09021 (damasco), 09279 (ciruela). Límite de Gemini alcanzado el 22 dic; se restablece el 23 dic.
+- Ingredientes subidos: 09003 (manzana con piel), 09004 (manzana sin piel).
