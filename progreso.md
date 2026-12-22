@@ -20,5 +20,6 @@
 - Ingredientes: 11457 (espinaca), 11090 (brócoli), 09316 (frutilla), 09266 (ananá), 09176 (mango). Tanda 4 completa.
 
 ## Tanda 5 (22 dic 2026) · en curso
-- Recetas subidas: BR104, US01, VE08, CU19, UY10. Pendiente: ES03 (cocido: rechazado, se repite sin segundo cuenco ni cuchara ni ventana).
+- Recetas subidas: BR104, US01, VE08, CU19, UY10, ES03 (tanda 5 de recetas completa).
 - Ingredientes pendientes: 09003, 09004, 09218, 09112, 09159, 09132, 09252, 09236, 09021, 09279.
+- Ingredientes subidos: 09003 (manzana con piel).
