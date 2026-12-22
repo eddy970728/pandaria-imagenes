@@ -11,6 +11,6 @@
 
 ## Tanda 3 (21 dic 2026) · en curso
 - Subidas: R33 (Gazpacho), VE01 (Arepa reina pepiada), CU08 (Vaca frita), UY03 (Puchero), MX04 (Enchiladas verdes), BR102 (Brigadeiro).
-- Ingredientes subidos: 18069 (pan blanco), 20120 (fideos secos), 01026 (mozzarella), 01116 (yogur), 01001 (manteca), 23562 (carne picada).
+- Ingredientes subidos: 18069 (pan blanco), 20120 (fideos secos), 01026 (mozzarella), 01116 (yogur), 01001 (manteca), 23562 (carne picada), 16015 (porotos negros).
 - Rechazadas: 01026 (primer intento: mozzarella fresca en bola; Eddy prefirió la de barra).
-- Pendientes: 16015, 16069, 15121, 11485.
+- Pendientes: 16069, 15121, 11485.
