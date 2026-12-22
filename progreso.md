@@ -16,3 +16,5 @@
 
 ## Tanda 4 (21 dic 2026) · en curso
 - Subidas: US19, R36, VE07, CU04, UY16, MX30.
+- Ingredientes: 11507 (boniato), 11134 (mandioca), 11167 (choclo), 09037 (palta), 11205 (pepino).
+- Pendientes: 11457 (espinaca), 11090 (brócoli), 09316 (frutilla), 09266 (ananá), 09176 (mango). Límite de Gemini alcanzado; se restablece el 22 dic.
