@@ -14,7 +14,7 @@
 - Ingredientes subidos: 18069 (pan blanco), 20120 (fideos secos), 01026 (mozzarella), 01116 (yogur), 01001 (manteca), 23562 (carne picada), 16015 (porotos negros), 16069 (lentejas), 15121 (atún), 11485 (zapallo).
 - Rechazadas: 01026 (primer intento: mozzarella fresca en bola; Eddy prefirió la de barra).
 
-## Tanda 4 (21 dic 2026) · en curso
+## Tanda 4 (21 dic 2026) · completa
 - Subidas: US19, R36, VE07, CU04, UY16, MX30.
 - Ingredientes: 11507 (boniato), 11134 (mandioca), 11167 (choclo), 09037 (palta), 11205 (pepino).
-- Pendientes: 11457 (espinaca), 11090 (brócoli), 09316 (frutilla), 09266 (ananá), 09176 (mango). Límite de Gemini alcanzado; se restablece el 22 dic.
+- Ingredientes: 11457 (espinaca), 11090 (brócoli), 09316 (frutilla), 09266 (ananá), 09176 (mango). Tanda 4 completa.
