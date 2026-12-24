@@ -34,3 +34,5 @@
 - Pendiente de la tanda 6: receta CU21 (tostones) e ingredientes 09302, 09042 y 09139. Gemini vuelve a las 19:01.
 
 24 dic (cuenta Luna DoggyBru): subidas UY08, MX67, BR105, US05, ES04, VE09 e ingredientes 09302, 09042, 09139, 09231, 09089, 09094, 09421, 09298, 09291, 12104, 09286, 09263, 09191. Pendiente: receta CU21 (tostones, forma poco natural).
+
+24 dic (cuenta Luna DoggyBru, segunda subida): CU03, UY07, MX18, BR138, US12, R26, VE13, CU02, UY11, MX09, BR107, US45 e ingredientes 09220, 09241, 09270, 09100, 09277. Pendiente: CU21 y 09278 (rechazadas), 09447 en adelante. Gemini Luna se restablece ~21:04.
