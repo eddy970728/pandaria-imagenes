@@ -38,3 +38,4 @@
 24 dic (cuenta Luna DoggyBru, segunda subida): CU03, UY07, MX18, BR138, US12, R26, VE13, CU02, UY11, MX09, BR107, US45 e ingredientes 09220, 09241, 09270, 09100, 09277. Pendiente: CU21 y 09278 (rechazadas), 09447 en adelante. Gemini Luna se restablece ~21:04.
 
 28 dic (ChatGPT): subidas CU21 e ingredientes 09278, 09447, 09446. Seguir desde 09175 en la cola.
+- 28 dic (Gemini, Luna DoggyBru): 12 frutas y aceitunas (09175 a 09322). Seguir en la cola desde 09001.
