@@ -39,3 +39,4 @@
 
 28 dic (ChatGPT): subidas CU21 e ingredientes 09278, 09447, 09446. Seguir desde 09175 en la cola.
 - 28 dic (Gemini, Luna DoggyBru): 12 frutas y aceitunas (09175 a 09322). Seguir en la cola desde 09001.
+- 28 dic (Gemini): 11 recetas (R34, VE11, CU20, UY17, MX01, BR164, US44, ES02, VE10, CU22, MX48). IT62 generada, falta descargarla.
