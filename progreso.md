@@ -41,3 +41,4 @@
 - 28 dic (Gemini, Luna DoggyBru): 12 frutas y aceitunas (09175 a 09322). Seguir en la cola desde 09001.
 - 28 dic (Gemini): 11 recetas (R34, VE11, CU20, UY17, MX01, BR164, US44, ES02, VE10, CU22, MX48). IT62 generada, falta descargarla.
 - 28 dic (Gemini): 6 ingredientes (09001, 11251, 11252, 11109, 11091, 11135). Seguir desde 09059; falta descargar IT62.
+- 30 dic (Gemini, Eddy): 11 recetas (BR167 a VE12). Falta IT62.
