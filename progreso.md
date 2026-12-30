@@ -43,3 +43,4 @@
 - 28 dic (Gemini): 6 ingredientes (09001, 11251, 11252, 11109, 11091, 11135). Seguir desde 09059; falta descargar IT62.
 - 30 dic (Gemini, Eddy): 11 recetas (BR167 a VE12). Falta IT62.
 - 30 dic (Gemini, Eddy): 14 recetas (CU51 a UY251 e IT62).
+- 30 dic (Gemini, Eddy y Luna DoggyBru): 15 ingredientes (09059 a 11291). Seguir desde 11246.
