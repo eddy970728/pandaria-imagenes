@@ -45,3 +45,4 @@
 - 30 dic (Gemini, Eddy): 14 recetas (CU51 a UY251 e IT62).
 - 30 dic (Gemini, Eddy y Luna DoggyBru): 15 ingredientes (09059 a 11291). Seguir desde 11246.
 - 30 dic (Gemini, Luna DoggyBru): 24 ingredientes (11246 a 11674).
+- 30 dic (Gemini, Luna DoggyBru, hasta el límite): 24 ingredientes. 11007 alcaucil rechazado (ventana al fondo), se repite.
